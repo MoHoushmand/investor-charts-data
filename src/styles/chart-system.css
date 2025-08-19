@@ -1,0 +1,164 @@
+/* QDero Universal Chart System - Consistent Design Across All Charts */
+
+/* Chart Container with Consistent Styling */
+.qdero-chart-container {
+  background: var(--qdero-card-bg) !important;
+  border: 2px solid var(--qdero-border-primary) !important;
+  border-radius: 16px !important;
+  box-shadow: var(--qdero-glow-primary) !important;
+  padding: 24px !important;
+  backdrop-filter: blur(12px) !important;
+  transition: all 0.3s ease !important;
+  margin-bottom: 24px !important;
+}
+
+.qdero-chart-container:hover {
+  box-shadow: var(--qdero-glow-secondary) !important;
+  border-color: var(--qdero-border-secondary) !important;
+  transform: translateY(-2px) !important;
+}
+
+/* Chart Tab System */
+.qdero-chart-tabs {
+  background: var(--qdero-bg-secondary) !important;
+  border: 2px solid var(--qdero-border-primary) !important;
+  border-radius: 12px !important;
+  padding: 6px !important;
+  margin-bottom: 20px !important;
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.3) !important;
+}
+
+.qdero-chart-tab {
+  background: transparent !important;
+  color: var(--qdero-text-secondary) !important;
+  border: 2px solid transparent !important;
+  border-radius: 8px !important;
+  padding: 12px 20px !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+}
+
+.qdero-chart-tab:hover {
+  background: rgba(0, 212, 255, 0.1) !important;
+  color: var(--qdero-primary) !important;
+  border-color: var(--qdero-border-accent) !important;
+  box-shadow: 0 0 8px rgba(0, 212, 255, 0.2) !important;
+}
+
+.qdero-chart-tab[data-state="active"] {
+  background: var(--qdero-gradient) !important;
+  color: var(--qdero-bg-primary) !important;
+  border-color: var(--qdero-border-primary) !important;
+  box-shadow: var(--qdero-glow-primary) !important;
+}
+
+/* Chart Content Area */
+.qdero-chart-content {
+  background: var(--qdero-bg-secondary) !important;
+  border: 1px solid var(--qdero-border-accent) !important;
+  border-radius: 12px !important;
+  padding: 20px !important;
+  min-height: 400px !important;
+}
+
+/* Data Table Styling */
+.qdero-data-table {
+  background: var(--qdero-bg-primary) !important;
+  border: 2px solid var(--qdero-border-primary) !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  margin-top: 20px !important;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.2) !important;
+}
+
+.qdero-data-table th {
+  background: var(--qdero-gradient) !important;
+  color: var(--qdero-bg-primary) !important;
+  padding: 16px !important;
+  font-weight: 700 !important;
+  border: none !important;
+}
+
+.qdero-data-table td {
+  background: var(--qdero-bg-secondary) !important;
+  color: var(--qdero-text-primary) !important;
+  padding: 14px 16px !important;
+  border-bottom: 1px solid var(--qdero-border-accent) !important;
+}
+
+.qdero-data-table tr:hover td {
+  background: rgba(0, 212, 255, 0.05) !important;
+  color: var(--qdero-primary) !important;
+}
+
+/* Collapsible Table Toggle */
+.qdero-table-toggle {
+  background: var(--qdero-gradient) !important;
+  color: var(--qdero-bg-primary) !important;
+  border: 2px solid var(--qdero-border-primary) !important;
+  border-radius: 8px !important;
+  padding: 10px 16px !important;
+  font-weight: 600 !important;
+  box-shadow: var(--qdero-glow-primary) !important;
+  transition: all 0.3s ease !important;
+  margin-top: 16px !important;
+}
+
+.qdero-table-toggle:hover {
+  box-shadow: var(--qdero-glow-secondary) !important;
+  transform: translateY(-1px) !important;
+}
+
+/* Force Recharts Dark Theme */
+.recharts-wrapper {
+  background: transparent !important;
+}
+
+.recharts-surface {
+  background: var(--qdero-bg-secondary) !important;
+}
+
+.recharts-cartesian-grid line {
+  stroke: var(--qdero-border-accent) !important;
+  stroke-opacity: 0.3 !important;
+}
+
+.recharts-text {
+  fill: var(--qdero-text-secondary) !important;
+}
+
+.recharts-default-tooltip {
+  background: var(--qdero-bg-primary) !important;
+  border: 2px solid var(--qdero-border-primary) !important;
+  border-radius: 8px !important;
+  box-shadow: var(--qdero-glow-primary) !important;
+  color: var(--qdero-text-primary) !important;
+}
+
+.recharts-legend-wrapper {
+  color: var(--qdero-text-primary) !important;
+}
+
+/* Chart Title Styling */
+.qdero-chart-title {
+  color: var(--qdero-text-primary) !important;
+  font-size: 1.5rem !important;
+  font-weight: 700 !important;
+  margin-bottom: 8px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+
+.qdero-chart-title .lucide {
+  color: var(--qdero-primary) !important;
+  width: 24px !important;
+  height: 24px !important;
+}
+
+.qdero-chart-description {
+  color: var(--qdero-text-secondary) !important;
+  font-size: 1rem !important;
+  margin-bottom: 20px !important;
+}

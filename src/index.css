@@ -1,0 +1,50 @@
+@import './styles/brand.css';
+@import './styles/chart-system.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #0a0f1c;
+    --foreground: #e2e8f0;
+    --card: #0d1117;
+    --card-foreground: #e2e8f0;
+    --popover: #0d1117;
+    --popover-foreground: #e2e8f0;
+    --primary: #00d4ff;
+    --primary-foreground: #0a0f1c;
+    --secondary: #0f1419;
+    --secondary-foreground: #e2e8f0;
+    --muted: #1a1f2e;
+    --muted-foreground: #94a3b8;
+    --accent: #66b3ff;
+    --accent-foreground: #0a0f1c;
+    --destructive: #ef4444;
+    --destructive-foreground: #e2e8f0;
+    --border: rgba(0, 212, 255, 0.3);
+    --input: rgba(0, 212, 255, 0.3);
+    --ring: #00d4ff;
+    --radius: 0.75rem;
+    --sidebar-background: #0f1419;
+    --sidebar-foreground: #e2e8f0;
+    --sidebar-primary: #00d4ff;
+    --sidebar-primary-foreground: #0a0f1c;
+    --sidebar-accent: #1a1f2e;
+    --sidebar-accent-foreground: #e2e8f0;
+    --sidebar-border: rgba(0, 212, 255, 0.3);
+    --sidebar-ring: #00d4ff;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  pre, code {
+    @apply font-mono;
+  }
+}
