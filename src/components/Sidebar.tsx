@@ -32,7 +32,7 @@ const Sidebar: React.FC<SidebarProps> = ({
       <div className="p-6 border-b border-cyan-400/20 bg-gradient-to-r from-cyan-400/20 to-orange-400/20">
         <div className="flex items-center justify-between">
           <div>
-            <h1 className="text-xl font-bold text-white qdero-gradient-text">QDero</h1>
+            <img src="/D64.png" alt="QDaria" className="w-24" />
             <p className="text-cyan-300 text-sm">Quantum+AI Platform</p>
           </div>
           <Button
@@ -66,7 +66,7 @@ const Sidebar: React.FC<SidebarProps> = ({
                   {String(slide.id + 1).padStart(2, '0')}
                 </div>
                 <div className="font-medium text-sm">
-                  {slide.title}
+                  {slide.title.replace("QDero", "QDaria")}
                 </div>
               </div>
             </Button>

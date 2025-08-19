@@ -25,7 +25,7 @@ const PitchDeck: React.FC = () => {
   const [sidebarOpen, setSidebarOpen] = useState(true);
 
   const slides = [
-    { id: 0, title: 'QDero - Quantum+AI', component: TitleSlide },
+    { id: 0, title: 'QDaria - Quantum+AI', component: TitleSlide },
     { id: 1, title: 'Problem', component: ProblemSlide },
     { id: 2, title: 'Solution', component: EnhancedSolutionSlide },
     { id: 3, title: 'Market Opportunity', component: MarketSlide },
@@ -54,7 +54,7 @@ const PitchDeck: React.FC = () => {
       printWindow.document.write(`
         <html>
           <head>
-            <title>QDero Investor Pitch Deck</title>
+            <title>QDaria Investor Pitch Deck</title>
             <style>
               body { font-family: Arial, sans-serif; margin: 20px; background: #0a0f1c; color: #e2e8f0; }
               .slide { page-break-after: always; padding: 20px; }
@@ -66,13 +66,13 @@ const PitchDeck: React.FC = () => {
           </head>
           <body>
             <div class="header">
-              <h1>QDero - Quantum+AI Platform</h1>
+              <h1>QDaria - Quantum+AI Platform</h1>
               <p>Investor Pitch Deck - Series A Funding Round</p>
               <p>€12M Investment Opportunity</p>
             </div>
             <div class="slide">
               <h2>Executive Summary</h2>
-              <p>QDero is revolutionizing enterprise computing by making quantum+AI accessible through our cloud-native platform.</p>
+              <p>QDaria is revolutionizing enterprise computing by making quantum+AI accessible through our cloud-native platform.</p>
               <p>Market Opportunity: €27.9B obtainable market in target regions</p>
               <p>Funding Ask: €12M Series A for 18-month runway to profitability</p>
               <p>Market Opportunity: €27.9B obtainable market in target regions</p>
@@ -114,10 +114,7 @@ const PitchDeck: React.FC = () => {
               >
                 {sidebarOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
               </Button>
-              <Badge variant="outline" className="bg-cyan-400/20 text-cyan-300 border-cyan-400/30">
-                <Euro className="w-3 h-3 mr-1" />
-                Series A - €12M
-              </Badge>
+              <img src="/logomark.png" alt="Logomark" className="w-12 h-12" />
             </div>
             
             <div className="flex items-center gap-2">
