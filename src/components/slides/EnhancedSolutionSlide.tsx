@@ -70,7 +70,7 @@ const EnhancedSolutionSlide: React.FC = () => {
             <Card className="qdaria-card">
               <CardHeader>
                 <CardTitle className="flex items-center gap-2 text-white">
-                  <Cpu className="w-6 h-6 text-[#CCFF00]" />
+                  <img src="/Zipminator.svg" alt="Zipminator" className="w-6 h-6" />
                   System Architecture
                 </CardTitle>
               </CardHeader>

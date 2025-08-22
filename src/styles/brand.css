@@ -1,62 +1,62 @@
-/* QDero Brand Colors - Quantum Computing Dark Blue/Cyan Theme */
+/* QDaria Brand Colors - Quantum Computing Dark Blue/Cyan Theme */
 :root {
   /* Primary Dark Background Colors - Deep Navy/Black */
-  --qdero-bg-primary: #0a0f1c;
-  --qdero-bg-secondary: #0f1419;
-  --qdero-bg-tertiary: #1a1f2e;
-  --qdero-bg-card: #0d1117;
+  --qdaria-bg-primary: #0a0f1c;
+  --qdaria-bg-secondary: #0f1419;
+  --qdaria-bg-tertiary: #1a1f2e;
+  --qdaria-bg-card: #0d1117;
   
   /* Card Backgrounds - Dark Navy with Subtle Transparency */
-  --qdero-card-bg: rgba(13, 17, 23, 0.95);
-  --qdero-card-bg-hover: rgba(15, 20, 25, 0.98);
+  --qdaria-card-bg: rgba(13, 17, 23, 0.95);
+  --qdaria-card-bg-hover: rgba(15, 20, 25, 0.98);
   
   /* Bright Cyan/Blue Colors */
-  --qdero-primary: #00d4ff;
-  --qdero-secondary: #0099cc;
-  --qdero-accent: #66b3ff;
-  --qdero-bright: #33ccff;
+  --qdaria-primary: #00d4ff;
+  --qdaria-secondary: #0099cc;
+  --qdaria-accent: #66b3ff;
+  --qdaria-bright: #33ccff;
   
   /* Glow Effects - Cyan Blue */
-  --qdero-glow-primary: 0 0 20px rgba(0, 212, 255, 0.6), 0 0 40px rgba(0, 212, 255, 0.3);
-  --qdero-glow-secondary: 0 0 20px rgba(0, 153, 204, 0.5), 0 0 40px rgba(0, 153, 204, 0.2);
-  --qdero-glow-accent: 0 0 20px rgba(102, 179, 255, 0.4), 0 0 40px rgba(102, 179, 255, 0.2);
+  --qdaria-glow-primary: 0 0 20px rgba(0, 212, 255, 0.6), 0 0 40px rgba(0, 212, 255, 0.3);
+  --qdaria-glow-secondary: 0 0 20px rgba(0, 153, 204, 0.5), 0 0 40px rgba(0, 153, 204, 0.2);
+  --qdaria-glow-accent: 0 0 20px rgba(102, 179, 255, 0.4), 0 0 40px rgba(102, 179, 255, 0.2);
   
   /* Border Colors with Glow */
-  --qdero-border-primary: rgba(0, 212, 255, 0.7);
-  --qdero-border-secondary: rgba(0, 153, 204, 0.5);
-  --qdero-border-accent: rgba(102, 179, 255, 0.4);
+  --qdaria-border-primary: rgba(0, 212, 255, 0.7);
+  --qdaria-border-secondary: rgba(0, 153, 204, 0.5);
+  --qdaria-border-accent: rgba(102, 179, 255, 0.4);
   
   /* Gradients */
-  --qdero-gradient: linear-gradient(135deg, #00d4ff 0%, #0099cc 50%, #66b3ff 100%);
-  --qdero-gradient-subtle: linear-gradient(135deg, rgba(0, 212, 255, 0.1) 0%, rgba(102, 179, 255, 0.1) 100%);
+  --qdaria-gradient: linear-gradient(135deg, #00d4ff 0%, #0099cc 50%, #66b3ff 100%);
+  --qdaria-gradient-subtle: linear-gradient(135deg, rgba(0, 212, 255, 0.1) 0%, rgba(102, 179, 255, 0.1) 100%);
   
   /* Text Colors */
-  --qdero-text-primary: #e2e8f0;
-  --qdero-text-secondary: #94a3b8;
-  --qdero-text-muted: #64748b;
+  --qdaria-text-primary: #e2e8f0;
+  --qdaria-text-secondary: #94a3b8;
+  --qdaria-text-muted: #64748b;
 }
 
 /* Dark Cards with Cyan Borders - DEFAULT STATE */
-.qdero-card {
-  background: var(--qdero-card-bg) !important;
-  border: 1px solid var(--qdero-border-primary) !important;
-  box-shadow: var(--qdero-glow-primary) !important;
+.qdaria-card {
+  background: var(--qdaria-card-bg) !important;
+  border: 1px solid var(--qdaria-border-primary) !important;
+  box-shadow: var(--qdaria-glow-primary) !important;
   backdrop-filter: blur(12px);
-  color: var(--qdero-text-primary) !important;
+  color: var(--qdaria-text-primary) !important;
   transition: all 0.3s ease;
   border-radius: 12px;
 }
 
-.qdero-card:hover {
-  background: var(--qdero-card-bg-hover) !important;
-  box-shadow: var(--qdero-glow-secondary) !important;
-  border-color: var(--qdero-border-secondary) !important;
+.qdaria-card:hover {
+  background: var(--qdaria-card-bg-hover) !important;
+  box-shadow: var(--qdaria-glow-secondary) !important;
+  border-color: var(--qdaria-border-secondary) !important;
   transform: translateY(-2px);
 }
 
 /* Cyan Gradient Text */
-.qdero-gradient-text {
-  background: var(--qdero-gradient);
+.qdaria-gradient-text {
+  background: var(--qdaria-gradient);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -64,171 +64,171 @@
 }
 
 /* Cyan Buttons */
-.qdero-button {
-  background: var(--qdero-gradient) !important;
-  border: 1px solid var(--qdero-border-primary) !important;
-  color: var(--qdero-bg-primary) !important;
-  box-shadow: var(--qdero-glow-primary) !important;
+.qdaria-button {
+  background: var(--qdaria-gradient) !important;
+  border: 1px solid var(--qdaria-border-primary) !important;
+  color: var(--qdaria-bg-primary) !important;
+  box-shadow: var(--qdaria-glow-primary) !important;
   transition: all 0.3s ease;
   border-radius: 8px;
   font-weight: 600;
 }
 
-.qdero-button:hover {
-  box-shadow: var(--qdero-glow-secondary) !important;
+.qdaria-button:hover {
+  box-shadow: var(--qdaria-glow-secondary) !important;
   transform: translateY(-2px);
-  border-color: var(--qdero-border-secondary) !important;
+  border-color: var(--qdaria-border-secondary) !important;
 }
 
 /* Chart Styling */
-.qdero-chart {
-  background: var(--qdero-bg-secondary) !important;
-  border: 1px solid var(--qdero-border-primary) !important;
+.qdaria-chart {
+  background: var(--qdaria-bg-secondary) !important;
+  border: 1px solid var(--qdaria-border-primary) !important;
   border-radius: 12px;
   padding: 20px;
-  box-shadow: var(--qdero-glow-primary) !important;
+  box-shadow: var(--qdaria-glow-primary) !important;
 }
 
 /* Progress Bars with Cyan Glow */
-.qdero-progress {
-  background: var(--qdero-bg-secondary) !important;
-  border: 1px solid var(--qdero-border-primary) !important;
+.qdaria-progress {
+  background: var(--qdaria-bg-secondary) !important;
+  border: 1px solid var(--qdaria-border-primary) !important;
   border-radius: 8px;
   overflow: hidden;
 }
 
-.qdero-progress-bar {
-  background: var(--qdero-gradient) !important;
+.qdaria-progress-bar {
+  background: var(--qdaria-gradient) !important;
   box-shadow: 0 0 15px rgba(0, 212, 255, 0.6) !important;
   transition: all 0.3s ease;
 }
 
 /* Stat Cards with Cyan Glow */
-.qdero-stat-card {
-  background: var(--qdero-card-bg) !important;
-  border: 1px solid var(--qdero-border-primary) !important;
-  box-shadow: var(--qdero-glow-primary) !important;
+.qdaria-stat-card {
+  background: var(--qdaria-card-bg) !important;
+  border: 1px solid var(--qdaria-border-primary) !important;
+  box-shadow: var(--qdaria-glow-primary) !important;
   border-radius: 12px;
-  color: var(--qdero-text-primary) !important;
+  color: var(--qdaria-text-primary) !important;
 }
 
 /* Badge Styling */
-.qdero-badge {
-  background: var(--qdero-gradient) !important;
-  color: var(--qdero-bg-primary) !important;
-  border: 1px solid var(--qdero-border-primary) !important;
+.qdaria-badge {
+  background: var(--qdaria-gradient) !important;
+  color: var(--qdaria-bg-primary) !important;
+  border: 1px solid var(--qdaria-border-primary) !important;
   box-shadow: 0 0 10px rgba(0, 212, 255, 0.4) !important;
   font-weight: 600;
 }
 
 /* Tabs Styling */
-.qdero-tabs-list {
-  background: var(--qdero-bg-secondary) !important;
-  border: 1px solid var(--qdero-border-primary) !important;
+.qdaria-tabs-list {
+  background: var(--qdaria-bg-secondary) !important;
+  border: 1px solid var(--qdaria-border-primary) !important;
   border-radius: 8px;
   padding: 4px;
 }
 
-.qdero-tab {
+.qdaria-tab {
   background: transparent !important;
-  color: var(--qdero-text-secondary) !important;
+  color: var(--qdaria-text-secondary) !important;
   border: 1px solid transparent !important;
   transition: all 0.3s ease;
 }
 
-.qdero-tab[data-state="active"] {
-  background: var(--qdero-gradient) !important;
-  color: var(--qdero-bg-primary) !important;
-  border-color: var(--qdero-border-primary) !important;
+.qdaria-tab[data-state="active"] {
+  background: var(--qdaria-gradient) !important;
+  color: var(--qdaria-bg-primary) !important;
+  border-color: var(--qdaria-border-primary) !important;
   box-shadow: 0 0 10px rgba(0, 212, 255, 0.4) !important;
 }
 
-.qdero-tab:hover {
+.qdaria-tab:hover {
   background: rgba(0, 212, 255, 0.1) !important;
-  color: var(--qdero-primary) !important;
+  color: var(--qdaria-primary) !important;
 }
 
 /* Force Dark Backgrounds on All Chart Components */
 .recharts-wrapper,
 .recharts-surface,
 .recharts-cartesian-grid-bg {
-  background: var(--qdero-bg-secondary) !important;
+  background: var(--qdaria-bg-secondary) !important;
 }
 
 .recharts-default-tooltip {
-  background: var(--qdero-bg-primary) !important;
-  border: 1px solid var(--qdero-border-primary) !important;
+  background: var(--qdaria-bg-primary) !important;
+  border: 1px solid var(--qdaria-border-primary) !important;
   border-radius: 8px !important;
-  box-shadow: var(--qdero-glow-primary) !important;
+  box-shadow: var(--qdaria-glow-primary) !important;
 }
 
 /* Table Styling */
-.qdero-table {
-  background: var(--qdero-bg-secondary) !important;
-  border: 1px solid var(--qdero-border-primary) !important;
+.qdaria-table {
+  background: var(--qdaria-bg-secondary) !important;
+  border: 1px solid var(--qdaria-border-primary) !importanT;
   border-radius: 12px;
   overflow: hidden;
 }
 
-.qdero-table th {
-  background: var(--qdero-bg-primary) !important;
-  color: var(--qdero-primary) !important;
-  border-bottom: 1px solid var(--qdero-border-primary) !important;
+.qdaria-table th {
+  background: var(--qdaria-bg-primary) !important;
+  color: var(--qdaria-primary) !important;
+  border-bottom: 1px solid var(--qdaria-border-primary) !important;
 }
 
-.qdero-table td {
-  background: var(--qdero-bg-secondary) !important;
-  color: var(--qdero-text-primary) !important;
-  border-bottom: 1px solid var(--qdero-border-accent) !important;
+.qdaria-table td {
+  background: var(--qdaria-bg-secondary) !important;
+  color: var(--qdaria-text-primary) !important;
+  border-bottom: 1px solid var(--qdaria-border-accent) !important;
 }
 
 /* Timeline Styling */
-.qdero-timeline {
+.qdaria-timeline {
   position: relative;
 }
 
-.qdero-timeline::before {
+.qdaria-timeline::before {
   content: '';
   position: absolute;
   left: 20px;
   top: 0;
   bottom: 0;
   width: 2px;
-  background: var(--qdero-gradient);
-  box-shadow: var(--qdero-glow-primary);
+  background: var(--qdaria-gradient);
+  box-shadow: var(--qdaria-glow-primary);
 }
 
-.qdero-timeline-item {
+.qdaria-timeline-item {
   position: relative;
   padding-left: 60px;
   margin-bottom: 40px;
 }
 
-.qdero-timeline-marker {
+.qdaria-timeline-marker {
   position: absolute;
   left: 12px;
   top: 8px;
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: var(--qdero-primary);
-  border: 3px solid var(--qdero-bg-primary);
-  box-shadow: var(--qdero-glow-primary);
+  background: var(--qdaria-primary);
+  border: 3px solid var(--qdaria-bg-primary);
+  box-shadow: var(--qdaria-glow-primary);
 }
 
 /* Footer Styling */
-.qdero-footer {
-  background: var(--qdero-bg-primary) !important;
-  border-top: 1px solid var(--qdero-border-primary) !important;
-  color: var(--qdero-text-secondary) !important;
+.qdaria-footer {
+  background: var(--qdaria-bg-primary) !important;
+  border-top: 1px solid var(--qdaria-border-primary) !important;
+  color: var(--qdaria-text-secondary) !important;
 }
 
-.qdero-footer a {
-  color: var(--qdero-primary) !important;
+.qdaria-footer a {
+  color: var(--qdaria-primary) !important;
   transition: color 0.3s ease;
 }
 
-.qdero-footer a:hover {
-  color: var(--qdero-bright) !important;
+.qdaria-footer a:hover {
+  color: var(--qdaria-bright) !important;
   text-shadow: 0 0 8px rgba(0, 212, 255, 0.5);
 }

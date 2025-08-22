@@ -1,9 +1,6 @@
 import React, { useState } from 'react';
-import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { Badge } from '@/components/ui/badge';
-import { ChevronLeft, ChevronRight, Download, Euro, Menu, X } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Download, Menu, X } from 'lucide-react';
 import Sidebar from './Sidebar';
 import TitleSlide from './slides/TitleSlide';
 import ProblemSlide from './slides/ProblemSlide';
@@ -25,7 +22,7 @@ const PitchDeck: React.FC = () => {
   const [sidebarOpen, setSidebarOpen] = useState(true);
 
   const slides = [
-    { id: 0, title: 'QDaria - Quantum+AI', component: TitleSlide },
+    { id: 0, title: '01 QDaria - Quantum+AI', component: TitleSlide },
     { id: 1, title: 'Problem', component: ProblemSlide },
     { id: 2, title: 'Solution', component: EnhancedSolutionSlide },
     { id: 3, title: 'Market Opportunity', component: MarketSlide },
@@ -75,8 +72,6 @@ const PitchDeck: React.FC = () => {
               <p>QDaria is revolutionizing enterprise computing by making quantum+AI accessible through our cloud-native platform.</p>
               <p>Market Opportunity: €27.9B obtainable market in target regions</p>
               <p>Funding Ask: €12M Series A for 18-month runway to profitability</p>
-              <p>Market Opportunity: €27.9B obtainable market in target regions</p>
-              <p>Funding Ask: €12M Series A for 18-month runway to profitability</p>
             </div>
           </body>
         </html>
@@ -114,13 +109,13 @@ const PitchDeck: React.FC = () => {
               >
                 {sidebarOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
               </Button>
-              <img src="/logomark.png" alt="Logomark" className="w-12 h-12" />
+              <img src="/logomark.png" alt="QDaria Logomark" className="h-10" />
             </div>
             
             <div className="flex items-center gap-2">
               <Button
                 size="sm"
-                className="qdero-button text-white hover:scale-105 transition-transform"
+                className="qdaria-button text-white hover:scale-105 transition-transform"
                 onClick={exportToPDF}
               >
                 <Download className="w-4 h-4 mr-2" />

@@ -1,10 +1,8 @@
 import React from 'react';
-import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
-import { TrendingUp, TrendingDown, Minus, X } from 'lucide-react';
+import { Badge } from '@/components/ui/badge';
+import { X } from 'lucide-react';
 
 interface SidebarProps {
   slides: Array<{ id: number; title: string; component: React.ComponentType<any> }>;
@@ -20,8 +18,6 @@ const Sidebar: React.FC<SidebarProps> = ({
   slides,
   currentSlide,
   setCurrentSlide,
-  scenario,
-  setScenario,
   isOpen,
   onToggle,
 }) => {
@@ -32,7 +28,7 @@ const Sidebar: React.FC<SidebarProps> = ({
       <div className="p-6 border-b border-cyan-400/20 bg-gradient-to-r from-cyan-400/20 to-orange-400/20">
         <div className="flex items-center justify-between">
           <div>
-            <img src="/D64.png" alt="QDaria" className="w-24" />
+            <img src="/D64.png" alt="QDaria Logo" className="h-12 mb-2" />
             <p className="text-cyan-300 text-sm">Quantum+AI Platform</p>
           </div>
           <Button
@@ -62,11 +58,8 @@ const Sidebar: React.FC<SidebarProps> = ({
               onClick={() => setCurrentSlide(slide.id)}
             >
               <div>
-                <div className="text-xs opacity-70">
-                  {String(slide.id + 1).padStart(2, '0')}
-                </div>
                 <div className="font-medium text-sm">
-                  {slide.title.replace("QDero", "QDaria")}
+                  {slide.title}
                 </div>
               </div>
             </Button>
